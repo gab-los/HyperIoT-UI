@@ -2458,7 +2458,7 @@
         <source>Sort by</source>
       </trans-unit>
       <trans-unit id="HYT_viewProject" datatype="html">
-        <source>view project</source>
+        <source>View project</source>
       </trans-unit>
       <trans-unit id="HYT_projectsCount" datatype="html">
         <source>Showing <x id="INTERPOLATION" equiv-text="{{hProjectsFiltered.length}}"/> projects of <x id="INTERPOLATION_1" equiv-text="{{hProjects.length}}"/></source>
