@@ -3889,6 +3889,10 @@
         <source>Go to alarm</source>
         <target>Vai all&apos;allarme</target>
       </trans-unit>
+      <trans-unit id="HYT_open_calendar" datatype="html">
+        <source>Open calendar</source>
+        <target>Apri calendario</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

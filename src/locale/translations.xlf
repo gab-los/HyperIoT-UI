@@ -2908,6 +2908,9 @@
       <trans-unit id="HYT_alarm_go_to" datatype="html">
         <source>Go to alarm</source>
       </trans-unit>
+      <trans-unit id="HYT_open_calendar" datatype="html">
+        <source>Open calendar</source>
+      </trans-unit>
     </body>
   </file>
 </xliff>
