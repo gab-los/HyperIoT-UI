@@ -67,11 +67,11 @@
     <div class="form-group row">
       <div id="falarm-col-addevent" class="col-12">
 
-        <hyt-button [color]="'hyt-base-default-white'" (clickFn)="addEvent()"
-          [isDisabled]="!form.get('alarm-name').valid || addEventMode">
-          <span class="hyt-icon icon-hyt_plus"></span>
+        <button matButton="outlined" (click)="addEvent()"
+          [disabled]="!form.get('alarm-name').valid || addEventMode">
+          <mat-icon fontSet="hyt-icon" fontIcon="icon-hyt_plus" />
           <span i18n="@@HYT_add_severity">Add severity</span>
-        </hyt-button>
+        </button>
 
       </div> <!-- Field Output -->
       <!-- end Summary table for events-->
@@ -200,15 +200,14 @@
 
     <!-- Save button for event only-->
     <div id="btn-edit-mode" class="col-12">
-      <hyt-button [color]="'hyt-base-default-white'" (clickFn)="saveEvent()" [isDisabled]="isSeverityInvalid()">
-        <span class="hyt-icon icon-hyt_save"></span>
+      <button matButton="filled" (click)="saveEvent()" [disabled]="isSeverityInvalid()">
         @if (!this.updateLabel) {
         <ng-container i18n="@@HYT_save_severity">Save Severity</ng-container>
         }
         @if (this.updateLabel) {
         <ng-container i18n="@@HYT_update_severity">Update Severity</ng-container>
         }
-      </hyt-button>
+      </button>
       <hyt-checkbox [(ngModel)]="addAnother" [ngModelOptions]="{standalone: true}" name="another_event" type="checkbox"
         id="another_event">
         <ng-container i18n="@@HYT_another_severity">Add another Severity</ng-container>
