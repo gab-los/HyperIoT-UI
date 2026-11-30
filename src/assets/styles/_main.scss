@@ -57,11 +57,6 @@ a.mat-mdc-button-base:hover {
   text-decoration: none;
 }
 
-hyt-button[type]:not(:disabled),
-hyt-icon-button[type]:not(:disabled) {
-  cursor: default;
-}
-
 .mdc-button__label .hyt-icon,
 .mdc-button__label .mat-icon {
   vertical-align: middle;
