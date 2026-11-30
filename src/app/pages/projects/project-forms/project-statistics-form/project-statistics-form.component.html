@@ -5,13 +5,10 @@
 
         <div id="container-add-statistic" class="col-12">
     
-          <hyt-button 
-            [color] = "'hyt-base-default-white'"
-            (clickFn)="loadEmpty()"
-          >
-            <span class="hyt-icon icon-hyt_plus"></span>
+          <button matButton="filled" (click)="loadEmpty()">
+            <mat-icon fontSet="hyt-icon" fontIcon="icon-hyt_plus" />
             Add statistic
-          </hyt-button>
+          </button>
     
         </div>
     

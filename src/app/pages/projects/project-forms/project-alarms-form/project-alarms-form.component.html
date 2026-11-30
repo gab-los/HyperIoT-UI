@@ -6,11 +6,10 @@
     @if (!editMode) {
     <div id="btn-edit-mode" class="col-12">
 
-      <hyt-button [color]="'hyt-base-default-white'" (clickFn)="addAlarm()">
-        <span class="hyt-icon icon-hyt_plus"></span>
+      <button matButton="filled" (click)="addAlarm()">
+        <mat-icon fontSet="hyt-icon" fontIcon="icon-hyt_plus" />
         <span i18n="@@HYT_add_alarm">Add alarm</span>
-
-      </hyt-button>
+      </button>
 
     </div>
     }
