@@ -93,8 +93,8 @@
     justify-content: center;
     flex-shrink: 0;
     border-bottom: 1px solid #e9ecef;
-    color: white;
-    background-color: #225a95;
+    color: var(--mat-sys-on-primary);
+    background-color: var(--mat-sys-primary);
     padding: 0.5rem 1rem;
     font-weight: 600;
     font-size: 1.4rem;
