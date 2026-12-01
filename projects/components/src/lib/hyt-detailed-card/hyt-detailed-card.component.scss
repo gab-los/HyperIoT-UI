@@ -78,7 +78,7 @@ $primaryDarker: #094894;
                     text-overflow: ellipsis;
                     font-size: 1.2em;
                     line-height: 35px;
-                    color: #0956b6;
+                    color: var(--mat-sys-primary);
                 }
 
                 .card-description {
@@ -97,7 +97,7 @@ $primaryDarker: #094894;
             }
 
             .card-elements {
-                color: #0956b6;
+                color: var(--mat-sys-primary);
                 display: flex;
                 flex-direction: column;
                 gap: 6px 0;
@@ -165,12 +165,12 @@ $primaryDarker: #094894;
     .delete-project-btn {
         width: 30px;
         height: 30px;
-        background-color: #523dd6;
+        background-color: var(--mat-sys-primary);
         text-align: center;
         position: absolute;
         top: -16px;
         right: -12px;
-        color: #fff;
+        color: var(--mat-sys-on-primary);
         border-radius: 50%;
         padding-top: 5px;
         cursor: pointer;
