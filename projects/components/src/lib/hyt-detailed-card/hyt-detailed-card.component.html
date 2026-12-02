@@ -3,6 +3,21 @@
     class="mat-elevation-z5 {{forceHover && 'hover'}}"
     [ngStyle]="{'background-image': imageFrontCard ? getImageUrl(imageFrontCard) : null}"
   >
+    @if (!imageFrontCard) {
+      <svg class="card-pattern" viewBox="0 0 522 668" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <rect class="card-pattern-bg" width="522" height="668" />
+        <polygon class="hex-line" points="184,-216.5 338,-216.5 415,-83 338,50.5 184,50.5 107,-83" />
+        <polygon class="hex-line" points="184,50.5 338,50.5 415,184 338,317.5 184,317.5 107,184" />
+        <polygon class="hex-line" points="-47,-83 107,-83 184,50.5 107,184 -47,184 -124,50.5" />
+        <polygon class="hex-line" points="415,-83 569,-83 646,50.5 569,184 415,184 338,50.5" />
+        <polygon class="hex-line" points="-47,184 107,184 184,317.5 107,451 -47,451 -124,317.5" />
+        <polygon class="hex-fill" points="184,317.5 338,317.5 415,451 338,584.5 184,584.5 107,451" />
+        <polygon class="hex-fill" points="184,584.5 338,584.5 415,718 338,851.5 184,851.5 107,718" />
+        <polygon class="hex-fill" points="-47,451 107,451 184,584.5 107,718 -47,718 -124,584.5" />
+        <polygon class="hex-fill" points="415,184 569,184 646,317.5 569,451 415,451 338,317.5" />
+        <polygon class="hex-fill" points="415,451 569,451 646,584.5 569,718 415,718 338,584.5" />
+      </svg>
+    }
     <div
       class="title-front-card title-front-card-{{imageFrontCard && 'custom-bg'}}"
     >
@@ -17,6 +32,21 @@
       class="box-card-hover"
       [ngStyle]="{'background-image': imageHoverCard ? getImageUrl(imageHoverCard) : null}"
     >
+      @if (!imageHoverCard) {
+        <svg class="card-pattern" viewBox="0 0 522 668" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+          <rect class="card-pattern-bg" width="522" height="668" />
+          <path class="hex-line" d="M177,-204.4 Q184,-216.5 198,-216.5 L324,-216.5 Q338,-216.5 345,-204.4 L408,-95.1 Q415,-83 408,-70.9 L345,38.4 Q338,50.5 324,50.5 L198,50.5 Q184,50.5 177,38.4 L114,-70.9 Q107,-83 114,-95.1 Z" />
+          <path class="hex-line" d="M177,62.6 Q184,50.5 198,50.5 L324,50.5 Q338,50.5 345,62.6 L408,171.9 Q415,184 408,196.1 L345,305.4 Q338,317.5 324,317.5 L198,317.5 Q184,317.5 177,305.4 L114,196.1 Q107,184 114,171.9 Z" />
+          <path class="hex-line" d="M177,329.6 Q184,317.5 198,317.5 L324,317.5 Q338,317.5 345,329.6 L408,438.9 Q415,451 408,463.1 L345,572.4 Q338,584.5 324,584.5 L198,584.5 Q184,584.5 177,572.4 L114,463.1 Q107,451 114,438.9 Z" />
+          <path class="hex-line" d="M177,596.6 Q184,584.5 198,584.5 L324,584.5 Q338,584.5 345,596.6 L408,705.9 Q415,718 408,730.1 L345,839.4 Q338,851.5 324,851.5 L198,851.5 Q184,851.5 177,839.4 L114,730.1 Q107,718 114,705.9 Z" />
+          <path class="hex-line" d="M-54,-70.9 Q-47,-83 -33,-83 L93,-83 Q107,-83 114,-70.9 L177,38.4 Q184,50.5 177,62.6 L114,171.9 Q107,184 93,184 L-33,184 Q-47,184 -54,171.9 L-117,62.6 Q-124,50.5 -117,38.4 Z" />
+          <path class="hex-line" d="M408,-70.9 Q415,-83 429,-83 L555,-83 Q569,-83 576,-70.9 L639,38.4 Q646,50.5 639,62.6 L576,171.9 Q569,184 555,184 L429,184 Q415,184 408,171.9 L345,62.6 Q338,50.5 345,38.4 Z" />
+          <path class="hex-line" d="M-54,196.1 Q-47,184 -33,184 L93,184 Q107,184 114,196.1 L177,305.4 Q184,317.5 177,329.6 L114,438.9 Q107,451 93,451 L-33,451 Q-47,451 -54,438.9 L-117,329.6 Q-124,317.5 -117,305.4 Z" />
+          <path class="hex-line" d="M408,196.1 Q415,184 429,184 L555,184 Q569,184 576,196.1 L639,305.4 Q646,317.5 639,329.6 L576,438.9 Q569,451 555,451 L429,451 Q415,451 408,438.9 L345,329.6 Q338,317.5 345,305.4 Z" />
+          <path class="hex-line" d="M-54,463.1 Q-47,451 -33,451 L93,451 Q107,451 114,463.1 L177,572.4 Q184,584.5 177,596.6 L114,705.9 Q107,718 93,718 L-33,718 Q-47,718 -54,705.9 L-117,596.6 Q-124,584.5 -117,572.4 Z" />
+          <path class="hex-line" d="M408,463.1 Q415,451 429,451 L555,451 Q569,451 576,463.1 L639,572.4 Q646,584.5 639,596.6 L576,705.9 Q569,718 555,718 L429,718 Q415,718 408,705.9 L345,596.6 Q338,584.5 345,572.4 Z" />
+        </svg>
+      }
       <div class="content-card">
         <span class="card-title">{{ title }}</span>
         <span
