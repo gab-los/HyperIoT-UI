@@ -6,32 +6,31 @@ $primaryDarker: var(--hyt-primary-dark);
     width: 225px;
     aspect-ratio: 4/5;
 
-    // hexagon pattern drawn in the template when no custom image is set, so it follows the theme
-    .card-pattern {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
+    // Hexagon pattern used when no custom image is set (.card-pattern): the SVG mask gives the shape,
+    // the background color gives the theme color
+    @mixin card-pattern($mask, $color) {
+        background-color: var(--mat-sys-surface-container-lowest);
 
-        .card-pattern-bg {
-            fill: var(--mat-sys-surface-container-lowest);
-        }
-
-        .hex-line {
-            fill: none;
-            stroke: var(--mat-sys-primary);
-            stroke-width: 3;
-        }
-
-        .hex-fill {
-            fill: var(--mat-sys-primary);
-            stroke: var(--mat-sys-surface-container-lowest);
-            stroke-width: 3;
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: $color;
+            mask-image: url($mask);
+            mask-repeat: no-repeat;
+            mask-position: bottom center;
+            mask-size: cover;
         }
     }
 
     mat-card {
+        &.card-pattern {
+            @include card-pattern("/assets/images/projects/card-front-mask.svg", var(--mat-sys-primary));
+        }
+
         background-color: var(--hyt-primary-dark-unsaturated);
         background-repeat: no-repeat;
         background-position: bottom center;
@@ -91,13 +90,12 @@ $primaryDarker: var(--hyt-primary-dark);
             transform: translateY(100%);
             transition: all .25s ease-in-out;
 
-            // the transform makes this box a stacking context: the pattern stays behind its content
-            .card-pattern {
-                z-index: -1;
+            &.card-pattern {
+                @include card-pattern("/assets/images/projects/card-back-mask.svg", var(--mat-sys-outline-variant));
 
-                .hex-line {
-                    stroke: var(--mat-sys-outline-variant);
-                    stroke-width: 2.5;
+                // the transform makes this box a stacking context: the pattern stays behind its content
+                &::before {
+                    z-index: -1;
                 }
             }
 
