@@ -4,10 +4,26 @@
   height: 100px;
 }
 
+.hexagon-shape {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hexagon-outline {
+  fill: none;
+  stroke: var(--mat-sys-secondary);
+  stroke-miterlimit: 10;
+}
+
+.hexagon-fill {
+  fill: var(--mat-sys-primary);
+}
+
 .hyt-hexagon-icon {
   position: absolute;
   font-size: 2.6em;
-  color: white;
+  color: var(--mat-sys-on-primary);
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
