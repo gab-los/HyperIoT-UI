@@ -54,7 +54,6 @@ $container-max-widths: (
 @import "../../../node_modules/bootstrap/scss/utilities/spacing";
 
 /* Abstracts */
-@import "./abstracts/functions";
 @import "./abstracts/mixins";
 
 /* Base */
@@ -62,17 +61,5 @@ $container-max-widths: (
 @import "./base/elements";
 @import "./base/typography.scss";
 
-/* Widget */
-@import "./widgets/generalWidget";
-@import "./widgets/lines";
-@import "./widgets/gauges";
-
-/* Layout */
-@import "./layout/navigation";
-@import "./layout/header";
-@import "./layout/sidebar";
-@import "./layout/body";
-
-/* Pages */
-@import "./pages/login";
-
+/* Vendors */
+@import "./vendors/plotly";

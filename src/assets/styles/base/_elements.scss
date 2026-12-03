@@ -2,6 +2,7 @@
 // :where() keeps the specificity at 0, so any class, Angular Material included, wins over them.
 
 :where(body) {
+  font-family: 'Exo';
   line-height: 1.5;
   color: var(--mat-sys-on-surface);
   background-color: var(--mat-sys-surface);
