@@ -1,6 +1,7 @@
 import { BodyMap, BodyMapAssociation } from '../../../dashboard/widget-settings-dialog/bodymap-settings/bodymap.model';
 import { DefibrillatorSettings } from '../../../dashboard/widget-settings-dialog/defibrillator-settings/defibrillator-settings.model';
 import { HPacket, HPacketField } from 'core';
+import { ColumnWidths } from 'components';
 import { DataSimulatorSettings } from '../../../dashboard/widget-settings-dialog/data-simulator-settings/data-simulator.models';
 import { ProductionTargetSettings } from '../../../dashboard/widget-settings-dialog/production-target-settings/production-target.model';
 import FieldRules = DataSimulatorSettings.FieldRules;
@@ -75,6 +76,7 @@ export interface ConfigModel {
         text: string;
         fontSize: number;
     }
+    columnWidths?: ColumnWidths;
 }
 
 export interface Step {
@@ -208,5 +210,6 @@ export interface ConfigButtonWidget {
     showPlay?: boolean,
     showRefresh?: boolean,
     showTable?: boolean,
-    hideFullScreen?: boolean
+    hideFullScreen?: boolean,
+    showSave?: boolean
 }

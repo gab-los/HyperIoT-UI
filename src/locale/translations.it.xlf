@@ -1336,6 +1336,18 @@
         <source>Close</source>
         <target>Chiudi</target>
       </trans-unit>
+      <trans-unit id="HYT_toolbar_save_column_widths" datatype="html">
+        <source>Save column widths</source>
+        <target>Salva larghezza colonne</target>
+      </trans-unit>
+      <trans-unit id="HYT_reset_column_widths" datatype="html">
+        <source>Reset column widths</source>
+        <target>Ripristina larghezza colonne</target>
+      </trans-unit>
+      <trans-unit id="HYT_column_widths_reset_on_apply" datatype="html">
+        <source>The columns will share the available width when you apply the settings</source>
+        <target>Le colonne si divideranno la larghezza disponibile quando applichi le impostazioni</target>
+      </trans-unit>
       <trans-unit id="HYT_export" datatype="html">
         <source>Export</source>
         <target>Esporta</target>

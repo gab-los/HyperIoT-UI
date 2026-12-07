@@ -6,6 +6,7 @@
 .hyt-lazy-pagination-table .table-wrapper {
   height: calc(100% - 50px);
   overflow-y: scroll;
+  overflow-x: auto;
   width: 100%;
 }
 .hyt-lazy-pagination-table .table-wrapper table {
@@ -21,6 +22,7 @@
   position: sticky;
   background-color: white;
   top: 0;
+  padding: 0 5px;
   text-overflow: ellipsis;
   overflow: hidden;
   white-space: nowrap;
@@ -38,6 +40,12 @@
 
 .hyt-lazy-pagination-table tr.single-row-data-elements td {
   padding: 0px 5px;
+}
+
+/* vertical grid lines, drawn as shadows so that the sticky header keeps them */
+.hyt-lazy-pagination-table .table-wrapper table thead th,
+.hyt-lazy-pagination-table tr.single-row-data-elements td {
+  box-shadow: inset -1px 0 var(--mat-sys-outline-variant);
 }
 
 /* Rule to change according to use */
