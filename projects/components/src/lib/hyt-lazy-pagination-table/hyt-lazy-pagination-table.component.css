@@ -20,7 +20,7 @@
 
 .hyt-lazy-pagination-table table thead th {
   position: sticky;
-  background-color: white;
+  background-color: var(--mat-sys-surface-container-high);
   top: 0;
   z-index: 2;
   padding: 0 5px;
