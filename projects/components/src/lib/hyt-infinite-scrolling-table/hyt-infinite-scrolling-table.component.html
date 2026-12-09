@@ -31,7 +31,7 @@
             </div>
             }
             @if (item.type !== 'FILE') {
-            {{ data[item.value] | hytFieldValue }}
+            <div class="cell-content">{{ data[item.value] | hytFieldValue }}</div>
             }
           </td>
           }
