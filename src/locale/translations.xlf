@@ -1011,6 +1011,9 @@
       <trans-unit id="HYT_column_widths_reset_on_apply" datatype="html">
         <source>The columns will share the available width when you apply the settings</source>
       </trans-unit>
+      <trans-unit id="HYT_dashboard_unsaved_column_widths" datatype="html">
+        <source>Some table column widths have not been saved.</source>
+      </trans-unit>
       <trans-unit id="HYT_export" datatype="html">
         <source>Export</source>
       </trans-unit>

@@ -1348,6 +1348,10 @@
         <source>The columns will share the available width when you apply the settings</source>
         <target>Le colonne si divideranno la larghezza disponibile quando applichi le impostazioni</target>
       </trans-unit>
+      <trans-unit id="HYT_dashboard_unsaved_column_widths" datatype="html">
+        <source>Some table column widths have not been saved.</source>
+        <target>Le larghezze delle colonne di alcune tabelle non sono state salvate.</target>
+      </trans-unit>
       <trans-unit id="HYT_export" datatype="html">
         <source>Export</source>
         <target>Esporta</target>

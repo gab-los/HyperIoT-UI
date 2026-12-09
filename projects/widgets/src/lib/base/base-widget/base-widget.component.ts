@@ -62,6 +62,12 @@ export abstract class BaseWidgetComponent implements OnChanges, OnInit, OnDestro
    */
   abstract configure(): void;
 
+  hasUnsavedChanges(): boolean {
+    return false;
+  }
+
+  applyUnsavedChanges(): void { }
+
   getWidgetConfig() {
     if (!(this.widget.config !== null
       && this.widget.config.packetId !== null

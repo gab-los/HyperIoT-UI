@@ -5,7 +5,7 @@ import { ColumnWidths } from 'components';
 import { DataSimulatorSettings } from '../../../dashboard/widget-settings-dialog/data-simulator-settings/data-simulator.models';
 import { ProductionTargetSettings } from '../../../dashboard/widget-settings-dialog/production-target-settings/production-target.model';
 import FieldRules = DataSimulatorSettings.FieldRules;
-import { ComponentRef } from '@angular/core';
+import type { BaseWidgetComponent } from '../base-widget.component';
 import { LineTypes } from '../../../dashboard/model/line.model';
 
 export interface WidgetConfig {
@@ -23,7 +23,7 @@ export interface WidgetConfig {
     dataTableUrl?: string;
     packetId?: number;
     config?: ConfigModel;
-    instance?: ComponentRef<any>
+    instance?: BaseWidgetComponent;
 }
 
 export interface InternalConfigModel {

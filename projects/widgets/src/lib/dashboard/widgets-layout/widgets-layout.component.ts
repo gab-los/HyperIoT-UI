@@ -13,8 +13,9 @@ import {
 } from 'core';
 
 import { ConfirmDialogService, DialogService } from 'components';
-import { Observable, Subject, Subscription } from 'rxjs';
+import { Observable, of, Subject, Subscription } from 'rxjs';
 import { map, takeUntil } from 'rxjs/operators';
+import { BaseWidgetComponent } from '../../base/base-widget/base-widget.component';
 import { WidgetAction, WidgetConfig } from '../../base/base-widget/model/widget.model';
 import { ServiceType } from '../../service/model/service-type';
 import { DashboardConfigService } from '../dashboard-config.service';
@@ -540,13 +541,7 @@ export class WidgetsDashboardLayoutComponent implements OnInit, OnDestroy {
   }
 
   saveDashboard(): void {
-    const snapshot = this.getDashboardSnapshot();
-    if (snapshot === this.lastSavedSnapshot) {
-      return;
-    }
-    this.lastSavedSnapshot = snapshot;
-
-    this.configService.putConfig(this.dashboardValue.id, this.dashboard)
+    this.putDashboard()
       .pipe(
         takeUntil(this.ngUnsubscribe)
       )
@@ -555,6 +550,30 @@ export class WidgetsDashboardLayoutComponent implements OnInit, OnDestroy {
           console.log('Dashboard updated');
         }
       });
+  }
+
+  hasUnsavedChanges(): boolean {
+    return this.getWidgetsWithUnsavedChanges().length > 0;
+  }
+
+  saveUnsavedChanges(): Observable<unknown> {
+    this.getWidgetsWithUnsavedChanges().forEach((widget) => widget.applyUnsavedChanges());
+    return this.putDashboard();
+  }
+
+  private putDashboard(): Observable<unknown> {
+    const snapshot = this.getDashboardSnapshot();
+    if (snapshot === this.lastSavedSnapshot) {
+      return of(null);
+    }
+    this.lastSavedSnapshot = snapshot;
+    return this.configService.putConfig(this.dashboardValue.id, this.dashboard);
+  }
+
+  private getWidgetsWithUnsavedChanges(): BaseWidgetComponent[] {
+    return this.dashboard
+      .map(({ instance }) => instance)
+      .filter((instance): instance is BaseWidgetComponent => !!instance?.hasUnsavedChanges());
   }
 
   private getTimestampFieldValue(packet: HPacket): number {
