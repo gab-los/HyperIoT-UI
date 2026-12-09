@@ -1014,6 +1014,12 @@
       <trans-unit id="HYT_dashboard_unsaved_column_widths" datatype="html">
         <source>Some table column widths have not been saved.</source>
       </trans-unit>
+      <trans-unit id="HYT_dashboard_changes_saved" datatype="html">
+        <source>Changes saved</source>
+      </trans-unit>
+      <trans-unit id="HYT_dashboard_changes_not_saved" datatype="html">
+        <source>Error saving the changes</source>
+      </trans-unit>
       <trans-unit id="HYT_export" datatype="html">
         <source>Export</source>
       </trans-unit>

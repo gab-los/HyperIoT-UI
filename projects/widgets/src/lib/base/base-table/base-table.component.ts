@@ -30,7 +30,7 @@ export abstract class BaseTableComponent extends BaseWidgetComponent {
 
   saveColumnWidths(): void {
     this.applyUnsavedChanges();
-    this.widgetAction.emit({ widget: this.widget, action: 'widget:auto-save' });
+    this.widgetAction.emit({ widget: this.widget, action: 'widget:save' });
   }
 
   override hasUnsavedChanges(): boolean {
@@ -41,6 +41,10 @@ export abstract class BaseTableComponent extends BaseWidgetComponent {
     this.widget.config ??= {};
     this.widget.config.columnWidths = this.columnWidths();
     this.columnWidthsChanged.set(false);
+  }
+
+  override restoreUnsavedChanges(): void {
+    this.columnWidthsChanged.set(true);
   }
 
   hasColumnWidths(): boolean {
